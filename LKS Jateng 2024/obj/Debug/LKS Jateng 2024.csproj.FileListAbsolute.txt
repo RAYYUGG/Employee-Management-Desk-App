@@ -1,0 +1,16 @@
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\bin\Debug\LKS Jateng 2024.exe.config
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\bin\Debug\LKS Jateng 2024.exe
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\bin\Debug\LKS Jateng 2024.pdb
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\bin\Debug\EntityFramework.dll
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\bin\Debug\EntityFramework.xml
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\obj\Debug\LKS Jateng 2024.csproj.AssemblyReference.cache
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\obj\Debug\LKS Jateng 2024.csproj.SuggestedBindingRedirects.cache
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\obj\Debug\LKS_Jateng_2024.Properties.Resources.resources
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\obj\Debug\LKS Jateng 2024.csproj.GenerateResource.cache
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\obj\Debug\LKS Jateng 2024.csproj.CoreCompileInputs.cache
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\obj\Debug\LKS Jateng 2024.csproj.CopyComplete
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\obj\Debug\LKS Jateng 2024.exe
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\obj\Debug\LKS Jateng 2024.pdb
+C:\Users\SMK TUNAS HARAPAN\OneDrive\Dokumen\LKS IT SOFTWARE\latihan\2\latihan\LKS Jateng 2024\LKS Jateng 2024\obj\Debug\LKS_Jateng_2024.Form1.resources
